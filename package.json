@@ -1,0 +1,22 @@
+{
+  "name": "telegram-mcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "express": "^5.2.1",
+    "node-telegram-bot-api": "^0.67.0",
+    "zod": "^4.4.3"
+  },
+  "type": "module",
+  "bin": {
+    "telegram-mcp": "./index.js"
+  }
+}
